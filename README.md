@@ -1,6 +1,6 @@
-# MealLens 0.1.0 – Grundgerüst
-Kostenloser PWA-Prototyp. Dateien in das Repository-Stammverzeichnis hochladen. Bei öffentlichem Repository GitHub Pages aus dem main-Branch und / (root) aktivieren. Bei privatem Repository alternatives Hosting prüfen.
-## Test
-HTTPS-Adresse auf iPhone/iPad öffnen. Foto und Galerie testen, Beschreibung per Tastatur diktieren, Navigation und Zurücksetzen prüfen. Zum Home-Bildschirm hinzufügen und Offline-Start nach erstmaligem Laden prüfen.
+# MealLens 0.1.1
+Alle neun Dateien in das bestehende Repository-Stammverzeichnis hochladen und committen. Nach erfolgreichem Pages-Deployment Safari öffnen und neu laden. Altes Home-Bildschirm-Symbol entfernen und die Website erneut zum Home-Bildschirm hinzufügen.
+## Tests
+Version 0.1.1, Kamerasymbol, Navigation, Foto/Galerie, Beschreibung, Tastaturdiktat, Analysevorschau, Zurücksetzen, Offline-Start und iPad-Layout prüfen.
 ## Grenzen
-Keine KI, keine dauerhafte Mahlzeitenspeicherung, keine Health-Schnittstellen, keine eigene Spracherkennung. Fotos und Texte bleiben nur während der Sitzung im Arbeitsspeicher. Keine externen API-Aufrufe. Geräteprüfung ausstehend.
+Keine KI, keine dauerhafte Speicherung, keine Health-Anbindung, keine eigene Spracherkennung. Nährwerte sind nicht berechnet. Fotos und Text bleiben nur im Arbeitsspeicher. Geräteprüfung ausstehend. Die grafische Gestaltung ist eine Annäherung an den Entwurf.
